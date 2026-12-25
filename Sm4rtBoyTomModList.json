@@ -6,24 +6,21 @@
 	"mods": [
 		{
 			"type": "mod",
-			"version": "4.1.2",
+			"version": "4.2.0",
 			"name": "StalkerAidsAndSupplements",
 			"displayName": "",
 			"author": "Sm4rtBoyTom",
 			"previousAuthors": "",
 			"released": "2024-08-01",
-			"updated": "2026-08-14",
-			"downloadURL": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.1.2",
+			"updated": "2026-11-14",
+			"downloadURL": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.2.0",
 			"modURL": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements",
 			"description": "Expansion of the First Aid System. Inspired by S.T.A.L.K.E.R Series. Compatible with Improved Afflictions. Please visit GitHub wiki for further information.",
 			"tags": "food, meds, pills, first aid, healing, medical, item, vitamin, tablets, drugs, recipe, blueprint, tinder, Sm4rtBoyTom, Tom, Sm4rt, Smart, pain, headache, bandage, cure, cooking, food, expansion, rework, smoking, affliction, buff, smoke, re-work, rework",
 			"categories": [
-				"Quality of Life",
 				"Gameplay",
 				"Gear Items",
-				"Food",
 				"Overhaul",
-				"Cheats",
 				"Misc"
 			],
 			"gameversion": [
@@ -37,19 +34,18 @@
 				"ModComponent",
 				"ModData",
 				"AlcoholMod",
-				"Moment",
 				"AfflictionComponent",
 				"ExpandedTradingFramework"
 			],
 			"status": {
-				"working": false,
+				"working": true,
 				"beta": false,
 				"patchnotes": "",
-				"notes": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases",
+				"notes": "",
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.58",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -286,25 +282,22 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.3.1",
+			"version": "1.4.0",
 			"name": "ForagersDelight",
 			"displayName": "",
 			"author": "Sm4rtBoyTom",
 			"previousAuthors": "",
 			"released": "2025-10-05",
-			"updated": "2026-08-14",
-			"downloadURL": "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.3.1",
-			"modURL": "https://github.com/Sm4rtBoyTom/Forager-s-Delight",
+			"updated": "2026-12-22",
+			"downloadURL": "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.4.0",
+			"modURL": "https://github.com/Sm4rtBoyTom/ForagersDelight",
 			"description": "Forager's Delight mod adds small (customizable) carry weight buff to all clothing items.",
 			"tags": "clothing, gear, weight, bonus, buff, carry, capacity, Sm4rtBoyTom, Tom, ",
 			"categories": [
 				"Quality of Life",
 				"Gameplay",
 				"Clothing",
-				"Overhaul",
-				"Utility Mod",
 				"Cheats",
-				"Misc"
 			],
 			"gameversion": [
 				"tftft"
@@ -319,11 +312,11 @@
 				"working": true,
 				"beta": false,
 				"patchnotes": "",
-				"notes": "https://github.com/Sm4rtBoyTom/Forager-s-Delight",
+				"notes": "",
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.58",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -426,14 +419,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.0.3",
+			"version": "1.0.4",
 			"name": "AutumnComforts",
 			"displayName": "AutumnComforts",
 			"author": "Sm4rtBoyTom",
 			"previousAuthors": "",
 			"released": "2026-10-27",
-			"updated": "2026-11-13",
-			"downloadURL": "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.3",
+			"updated": "2026-12-19",
+			"downloadURL": "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.4",
 			"modURL": "https://github.com/Sm4rtBoyTom/AutumnComforts",
 			"description": "Adds 4 new cooking recipes and a new ingredient - Pumpkin. Brings back some Items from 4DON event.",
 			"tags": "Food, Cook, Eat, Recipe, Craft, Pumpkin, Coffee, Soup, Pie, Seed, Sm4rtBoytom, 4DON, Days of Night, Four Days of Night",
@@ -459,7 +452,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.59",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -470,14 +463,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"name": "SweetTreats",
 			"displayName": "SweetTreats",
 			"author": "Sm4rtBoyTom",
 			"previousAuthors": "",
 			"released": "2026-11-14",
-			"updated": "2026-11-14",
-			"downloadURL": "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.0",
+			"updated": "2026-12-19",
+			"downloadURL": "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.1",
 			"modURL": "https://github.com/Sm4rtBoyTom/SweetTreats",
 			"description": "Adds Sweetening mechanic to most drink/food items",
 			"tags": "Food, Cook, Eat, Recipe, Craft, Coffee, Tea, Sm4rtBoytom, Sweet, Sugar, Jam",
@@ -505,7 +498,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.59",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
